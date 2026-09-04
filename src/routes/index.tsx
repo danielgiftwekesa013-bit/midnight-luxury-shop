@@ -8,16 +8,16 @@ import { useProducts } from "@/lib/queries";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "NOVA — Shop Premium Tech, Pay with M-Pesa" },
+      { title: "Fx — Shop rare goods, Pay with M-Pesa" },
       {
         name: "description",
         content:
-          "Browse featured premium tech and check out with M-Pesa in a few taps on your phone.",
+          "Browse featured rare goods and check out with M-Pesa in a few taps on your phone.",
       },
-      { property: "og:title", content: "NOVA — Shop Premium Tech, Pay with M-Pesa" },
+      { property: "og:title", content: "Fx — Shop Rare goods, Pay with M-Pesa" },
       {
         property: "og:description",
-        content: "Featured premium tech, one-tap Buy Now and instant M-Pesa checkout.",
+        content: "Featured Rare goods, one-tap Buy Now and instant M-Pesa checkout.",
       },
     ],
   }),
@@ -64,12 +64,12 @@ function Home() {
 
       <section className="premium-panel animate-rise mb-6 rounded-3xl p-5">
         <h2 className="text-xl font-extrabold leading-tight">
-          Shop premium.
+          Foreign Exchange.
           <br />
           Pay with M-Pesa.
         </h2>
         <p className="mt-1.5 text-xs text-muted-foreground">
-          Fast checkout. Delivered across Kenya.
+          Merchants of Happiness.
         </p>
       </section>
 

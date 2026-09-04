@@ -7,12 +7,12 @@ import { isValidPhone } from "@/lib/format";
 export const Route = createFileRoute("/auth")({
   head: () => ({
     meta: [
-      { title: "Sign in to NOVA" },
-      { name: "description", content: "Sign in or create your NOVA account with your phone number." },
-      { property: "og:title", content: "Sign in to NOVA" },
+      { title: "Sign in to Fx" },
+      { name: "description", content: "Sign in or create your Fx account with your phone number." },
+      { property: "og:title", content: "Sign in to Fx" },
       {
         property: "og:description",
-        content: "Sign in or create your NOVA account with your phone number.",
+        content: "Sign in or create your Fx account with your phone number.",
       },
     ],
   }),
@@ -35,7 +35,7 @@ function AuthScreen() {
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!isValidPhone(phone)) {
-      toast.error("Enter a valid Kenyan phone number.");
+      toast.error("Enter a valid phone number.");
       return;
     }
     if (password.length < 8) {
@@ -67,7 +67,7 @@ function AuthScreen() {
     <div className="min-h-dvh bg-background">
       <div className="mx-auto w-full max-w-[430px] px-5 pb-10 pt-[max(env(safe-area-inset-top),2.5rem)]">
         <span className="btn-primary grid size-14 place-items-center rounded-2xl font-display text-2xl font-black">
-          N
+          Fx
         </span>
         <h1 className="mt-6 text-2xl font-extrabold">
           {mode === "in" ? "Welcome back" : "Create your account"}

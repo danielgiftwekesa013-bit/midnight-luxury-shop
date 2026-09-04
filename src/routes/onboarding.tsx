@@ -6,9 +6,9 @@ export const Route = createFileRoute("/onboarding")({
   head: () => ({
     meta: [
       { title: "Welcome to NOVA" },
-      { name: "description", content: "A quick tour of premium mobile shopping with NOVA." },
-      { property: "og:title", content: "Welcome to NOVA" },
-      { property: "og:description", content: "A quick tour of premium mobile shopping with NOVA." },
+      { name: "description", content: "A quick tour of premium mobile shopping with Fx." },
+      { property: "og:title", content: "Welcome to Fx" },
+      { property: "og:description", content: "A quick tour of premium mobile shopping with Fx." },
     ],
   }),
   component: Onboarding,
@@ -17,7 +17,7 @@ export const Route = createFileRoute("/onboarding")({
 const slides = [
   {
     key: "logo",
-    title: "NOVA",
+    title: "Fx",
     tagline: "Premium shopping, in your pocket.",
   },
   {
@@ -55,7 +55,7 @@ function Onboarding() {
         <div key={slide.key} className="animate-rise flex flex-1 flex-col items-center justify-center text-center">
           {step === 0 && (
             <span className="btn-primary animate-pop grid size-24 place-items-center rounded-[28px] font-display text-4xl font-black">
-              N
+              Fx
             </span>
           )}
           {step === 1 && (
@@ -100,7 +100,7 @@ function Onboarding() {
             onClick={finish}
             className="btn-primary press h-14 w-full rounded-2xl text-sm font-bold"
           >
-            Get Started
+            Get Stonned
           </button>
         )}
       </div>

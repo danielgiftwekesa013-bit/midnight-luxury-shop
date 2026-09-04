@@ -15,9 +15,9 @@ export function TopBar({
     <header className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 py-3">
       <div className="flex min-w-0 items-center gap-2.5">
         <span className="btn-primary grid size-9 shrink-0 place-items-center rounded-xl text-sm font-black">
-          N
+          Fx
         </span>
-        <span className="truncate font-display text-lg font-extrabold tracking-tight">NOVA</span>
+        <span className="truncate font-display text-lg font-extrabold tracking-tight">Fx</span>
       </div>
       <div className="flex shrink-0 items-center gap-2">
         <button
