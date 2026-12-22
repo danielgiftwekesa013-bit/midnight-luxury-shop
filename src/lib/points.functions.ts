@@ -8,7 +8,7 @@ import { requireSupabaseAuth } from "@/integrations/supabase/auth-middleware";
  */
 export const redeemPoints = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
-  .inputValidator((input: { productId: string; source: "loyalty" | "referral" }) => input)
+  .validator((input: { productId: string; source: "loyalty" | "referral" }) => input)
   .handler(async ({ data, context }) => {
     const { supabase, userId } = context;
 

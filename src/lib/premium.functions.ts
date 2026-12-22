@@ -8,7 +8,7 @@ import { requireSupabaseAuth } from "@/integrations/supabase/auth-middleware";
  */
 export const startPremiumUnlock = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
-  .inputValidator((input: { phone: string; amount: number }) => input)
+  .validator((input: { phone: string; amount: number }) => input)
   .handler(async ({ data, context }) => {
     const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
 
@@ -60,7 +60,7 @@ export const startPremiumUnlock = createServerFn({ method: "POST" })
 
 export const getPremiumPaymentStatus = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
-  .inputValidator((input: { paymentId: string }) => input)
+  .validator((input: { paymentId: string }) => input)
   .handler(async ({ data, context }) => {
     const { data: payment } = await context.supabase
       .from("premium_payments")

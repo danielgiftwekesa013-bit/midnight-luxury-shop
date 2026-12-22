@@ -3,7 +3,7 @@ import { requireSupabaseAuth } from "@/integrations/supabase/auth-middleware";
 
 export const initiateMpesaPayment = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
-  .inputValidator((input: { orderId: string; phone: string }) => input)
+  .validator((input: { orderId: string; phone: string }) => input)
   .handler(async ({ data, context }) => {
     const { supabase, userId } = context;
 
@@ -61,7 +61,7 @@ export const initiateMpesaPayment = createServerFn({ method: "POST" })
  */
 export const getPaymentStatus = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
-  .inputValidator((input: { orderId: string }) => input)
+  .validator((input: { orderId: string }) => input)
   .handler(async ({ data, context }) => {
     const { data: order } = await context.supabase
       .from("orders")
