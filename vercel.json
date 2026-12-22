@@ -3,13 +3,3 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "tanstack-start"
 }
-{
-  "functions": {
-    "api/**/*.ts": {
-      "maxDuration": 10
-    }
-  },
-  "rewrites": [
-    { "source": "/(.*)", "destination": "/" }
-  ]
-}
